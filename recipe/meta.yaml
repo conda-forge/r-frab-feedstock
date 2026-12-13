@@ -3,7 +3,7 @@
 
 package:
   name: r-frab
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac749f212838ccfde89d468ec09b95ba02db935965972ec97caea390158ba7f0
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
